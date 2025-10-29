@@ -1,0 +1,95 @@
+{
+  "coffee": [
+    {
+      "name": "Espresso",
+      "price": "€2.80",
+      "description": "Rich and intense Italian espresso"
+    },
+    {
+      "name": "Double Espresso",
+      "price": "€2.80",
+      "description": "Double shot of espresso"
+    },
+    {
+      "name": "Cappuccino",
+      "price": "€3.50",
+      "description": "Classic Italian cappuccino with velvety milk foam"
+    },
+    {
+      "name": "Latte Macchiato",
+      "price": "€3.90",
+      "description": "Layered espresso with steamed milk"
+    },
+    {
+      "name": "Flat White",
+      "price": "€3.50",
+      "description": "Australian-style coffee with microfoam"
+    },
+    {
+      "name": "Café au Lait",
+      "price": "€3.50",
+      "description": "French-style coffee with hot milk"
+    },
+    {
+      "name": "Caramel Macchiato",
+      "price": "€4.50",
+      "description": "Espresso with caramel and steamed milk"
+    },
+    {
+      "name": "Vanilla Macchiato",
+      "price": "€4.50",
+      "description": "Espresso with vanilla and steamed milk"
+    },
+    {
+      "name": "Americano / Long Black",
+      "price": "€2.80",
+      "description": "Espresso with hot water"
+    }
+  ],
+  "food": [
+    {
+      "name": "Acai Bowl",
+      "price": "€10.50",
+      "description": "Fresh acai with banana, strawberries, blueberries, dates and coconut puree"
+    },
+    {
+      "name": "Breakfast Sandwiches",
+      "price": "€8-12",
+      "description": "Wide selection of freshly made breakfast sandwiches"
+    },
+    {
+      "name": "Toast Variations",
+      "price": "€7-10",
+      "description": "Colorful and healthy fruit bowls on toast"
+    }
+  ],
+  "desserts": [
+    {
+      "name": "Gourmet Cakes",
+      "price": "€4-7",
+      "description": "Daily selection of homemade gourmet cakes"
+    },
+    {
+      "name": "Cookies",
+      "price": "€3-4",
+      "description": "Freshly baked cookies"
+    },
+    {
+      "name": "Donuts",
+      "price": "€3.50",
+      "description": "Artisan donuts with various toppings"
+    },
+    {
+      "name": "Sweet Treats",
+      "price": "€4-6",
+      "description": "Various sweet specialties and desserts"
+    }
+  ],
+  "specialties": [
+    "Wide selection of premium teas",
+    "Seasonal fruit bowls",
+    "Vegan and gluten-free options available",
+    "Fresh pastries baked daily",
+    "Specialty coffee drinks"
+  ]
+}

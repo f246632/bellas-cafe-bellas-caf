@@ -1,0 +1,24 @@
+{
+  "google_rating": "4.3/5",
+  "total_reviews": "500+",
+  "reviews": [
+    {
+      "author": "Sarah M.",
+      "rating": 5,
+      "text": "Absolutely beautiful café with the most Instagram-worthy pink interior! The cakes are divine and the coffee is excellent. Perfect spot for brunch or afternoon tea.",
+      "date": "September 2024"
+    },
+    {
+      "author": "Michael B.",
+      "rating": 4,
+      "text": "Great atmosphere and delicious gourmet cakes. The outdoor terrace is lovely in summer. Service is friendly and the acai bowls are amazing!",
+      "date": "August 2024"
+    },
+    {
+      "author": "Julia K.",
+      "rating": 5,
+      "text": "One of my favorite cafés in Berlin! The pink decor is stunning, and they have such a wide selection of teas and coffees. The desserts are always fresh and beautifully presented.",
+      "date": "October 2024"
+    }
+  ]
+}
